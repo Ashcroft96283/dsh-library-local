@@ -28,7 +28,7 @@ jobs:
           cache: pnpm
 
       - name: Install dev dependencies
-        run: pnpm install --frozen-lockfile
+        run: pnpm install --frozen-lockfile --ignore-scripts
 
       - name: Node tests
         run: pnpm test

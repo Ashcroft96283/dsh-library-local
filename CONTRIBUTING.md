@@ -9,7 +9,7 @@
 - DSH `0.3.0-rc.3` 用于兼容性基线；浏览器测试需要 Chrome/Chromium（可用 `CHROME_PATH` 指定）
 
 ```powershell
-pnpm install --frozen-lockfile
+pnpm install --frozen-lockfile --ignore-scripts
 pnpm test
 pnpm test:e2e
 ```

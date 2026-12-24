@@ -43,7 +43,7 @@
 ```powershell
 git clone https://github.com/Ashcroft96283/dsh-library-local.git
 cd dsh-library-local
-pnpm install --frozen-lockfile
+pnpm install --frozen-lockfile --ignore-scripts
 pnpm test
 ```
 
@@ -121,7 +121,7 @@ $pnpm = '<DSH 安装目录>\resources\runtime\x64\primary-runtime\dependencies\p
 ## 开发与测试
 
 ```powershell
-pnpm install --frozen-lockfile
+pnpm install --frozen-lockfile --ignore-scripts
 pnpm test                 # 50 项 Node 测试
 pnpm test:e2e             # 9 组原功能 + 7 组隐私/备份浏览器 E2E
 pnpm test:e2e:preview     # 仅原功能浏览器 E2E
