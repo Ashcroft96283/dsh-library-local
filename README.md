@@ -1,5 +1,7 @@
 # 资料库 · `dsh-library-local`
 
+简体中文 | [English](README.en.md)
+
 一个面向 [DeepSeek Harness（DSH）](https://github.com/deepseek-ai/deepseek-harness) 的本地优先资料库插件：提供移动端风格的「资料库」面板、本地文本文件库、中文全文检索、抽取式摘要、原文问答，以及给 Agent 使用的检索/读取/保存工具。
 
 默认纯本地、零运行时依赖；可选开启经 DSH 已配置路由的 AI 问答/摘要，以及把资料用口令加密备份到用户自己的同步文件夹。
@@ -132,7 +134,7 @@ pnpm preview              # 本地预览，仅接受 127.0.0.1 精确 Host 与�
 
 浏览器测试是自包含的：创建临时资料目录、使用合成数据、自动启动临时 HTTP 服务并在结束后清理，不读取真实资料库；AI 测试使用确定性假模型路由，不发送真实模型请求。测试会生成被 `.gitignore` 忽略的 `artifacts/` 截图与结果文件。
 
-贡献前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)；变更记录见 [CHANGELOG.md](CHANGELOG.md)。
+贡献前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)；变更记录见 [CHANGELOG.md](CHANGELOG.md)；后续方向与明确不做的高级需求见 [ROADMAP.md](ROADMAP.md)。
 
 ## 项目结构
 

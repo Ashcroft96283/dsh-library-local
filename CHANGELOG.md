@@ -12,6 +12,7 @@
 - 浏览器测试自动探测 Chrome/Chromium 路径，`pnpm test:e2e` 同时运行原功能与隐私/备份两套 E2E。
 - 开发依赖安装使用 `--ignore-scripts`（esbuild 使用已发布的平台二进制包），避免 pnpm 11 的构建脚本审批策略阻塞 CI/新环境安装。
 - 界面文案进一步朴素化：原「端到端加密快照同步」改称「口令加密备份到同步文件夹」，同步逻辑与加密算法不变。
+- 首个公开 GitHub Release：补充英文 README、Issue 模板、Roadmap 与发布说明。
 
 ## 0.2.1 — 2026-12-24
 

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability or private data exposure
+    url: https://github.com/Ashcroft96283/dsh-library-local/security/advisories/new
+    about: Report vulnerabilities privately. Do not open a public issue with personal data or credentials.
+  - name: Read the privacy and security boundaries first
+    url: https://github.com/Ashcroft96283/dsh-library-local/blob/main/SECURITY.md
+    about: Understand what the plugin does and does not protect before filing.
