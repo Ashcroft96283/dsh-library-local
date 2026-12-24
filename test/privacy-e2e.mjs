@@ -5,7 +5,7 @@
  */
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
-import { mkdtemp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, mkdir, readFile, readdir, realpath, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { launchChrome } from '../scripts/cdp.mjs';
@@ -189,7 +189,7 @@ try {
   await waitFor(`!document.querySelector('[data-setting-action="push"]').disabled`);
   const withSync = JSON.parse(await readFile(join(stateRoot, 'settings.json'), 'utf8'));
   assert.equal(withSync.sync.enabled, true);
-  assert.equal(withSync.sync.directory, syncDir);
+  assert.equal(withSync.sync.directory, await realpath(syncDir));
 
   // 6. Manual encrypted push: remote folder gets only ciphertext, no passphrase.
   await setInput('[data-setting="passphrase"]', PASS);
