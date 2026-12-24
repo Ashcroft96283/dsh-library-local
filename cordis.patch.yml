@@ -1,0 +1,6 @@
+# dsh-library-local — 资料库
+# The library lives in $DSH_HOME/library by default; set DSH_LIBRARY_HOME to
+# point the host half at another directory.
+- insert:
+    - id: dsh-library
+      name: 'dsh-library-local'

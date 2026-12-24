@@ -1,0 +1,74 @@
+{
+  "name": "dsh-library-local",
+  "version": "0.2.2",
+  "description": "资料库 — DeepSeek Harness 本地优先的文件库、记忆面板与中文检索插件",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jay",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "library",
+    "knowledge-base",
+    "local-first",
+    "memory",
+    "chinese-search",
+    "privacy",
+    "ollama"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ashcroft96283/dsh-library-local.git"
+  },
+  "homepage": "https://github.com/Ashcroft96283/dsh-library-local#readme",
+  "bugs": {
+    "url": "https://github.com/Ashcroft96283/dsh-library-local/issues"
+  },
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "docs"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:e2e": "node test/preview-e2e.mjs && node test/privacy-e2e.mjs",
+    "test:e2e:preview": "node test/preview-e2e.mjs",
+    "test:e2e:privacy": "node test/privacy-e2e.mjs",
+    "seed": "node scripts/seed.mjs",
+    "preview": "node scripts/preview-server.mjs"
+  },
+  "packageManager": "pnpm@11.28.5",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.3 <0.4.0-0",
+    "node": ">=24.22.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
